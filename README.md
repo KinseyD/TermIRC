@@ -199,12 +199,6 @@ and other console chatter are not printed.
   connected from a running TermIRC (or `--listen`) is refused by the
   server.
 
-For simple automation:
-
-```bash
-printf 'libera/#ci deploy done\n'; sleep 2 | termirc --stdio
-```
-
 A driving program can use a coprocess (`subprocess.Popen`, `coproc`)
 to keep it running, write lines to its stdin and read lines from its
 stdout.
